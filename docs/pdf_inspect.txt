@@ -1,0 +1,47 @@
+PDF: /mnt/data/n9_revision_work/paper/n9_paper.pdf
+Pages: 15
+Encrypted: False
+Page sizes (pt, rounded):
+  - 612 x 792 (15 page(s))
+Metadata:
+  /Author: Weipeng Xue
+  /CreationDate: D:20260801213406Z
+  /Creator: LaTeX with hyperref
+  /Keywords: Shapiro inequality, cyclic inequality, holding region, computer-assisted proof
+  /ModDate: D:20260801213406Z
+  /PTEX.Fullbanner: This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) kpathsea version 6.4.0/dev
+  /Producer: pdfTeX-1.40.26
+  /Subject: Weighted Shapiro cyclic inequality
+  /Title: Exact holding region of the Tuan–Thuong weighted Shapiro cyclic inequality for n=9
+  /Trapped: /False
+Outline items: 26
+Form fields: 0
+Attachments: 0
+Annotations: 54
+
+Fonts (pdffonts, first 25 lines):
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+JRBHKL+LMRoman17-Regular             Type 1            Custom           yes yes yes    121  0
+UWTMBN+LMMathItalic12-Regular        Type 1            Custom           yes yes yes    122  0
+JRBHKL+LMRoman17-Regular             Type 1            Custom           yes yes yes    123  0
+OPNOUR+LMRoman12-Regular             Type 1            Custom           yes yes yes    124  0
+WEYAPO+LMMono12-Regular              Type 1            Custom           yes yes yes    125  0
+WCAPHI+LMRoman9-Bold                 Type 1            Custom           yes yes yes    126  0
+QMADUZ+LMRoman9-Regular              Type 1            Custom           yes yes yes    127  0
+FZRXFY+LMMathItalic9-Regular         Type 1            Custom           yes yes yes    128  0
+QMADUZ+LMRoman9-Regular              Type 1            Custom           yes yes yes    129  0
+ZXZWKO+LMMathItalic6-Regular         Type 1            Custom           yes yes yes    130  0
+ONAHZY+LMMathSymbols6-Regular        Type 1            Custom           yes yes yes    131  0
+RNOXIJ+LMRoman6-Regular              Type 1            Custom           yes yes yes    132  0
+LLBUIF+LMMathExtension10-Regular     Type 1            Custom           yes yes yes    133  0
+IDOSHQ+LMMathSymbols9-Regular        Type 1            Custom           yes yes yes    134  0
+KMEAWW+LMRoman10-Bold                Type 1            Custom           yes yes yes    135  0
+DULHUN+LMRoman10-Regular             Type 1            Custom           yes yes yes    136  0
+ARONDK+LMRoman12-Bold                Type 1            Custom           yes yes yes    138  0
+TPQZDW+LMMathItalic10-Regular        Type 1            Custom           yes yes yes    139  0
+DISMMJ+LMRoman7-Regular              Type 1            Custom           yes yes yes    140  0
+DULHUN+LMRoman10-Regular             Type 1            Custom           yes yes yes    161  0
+KZFPUY+LMMathSymbols10-Regular       Type 1            Custom           yes yes yes    162  0
+FRAGXB+LMMathItalic7-Regular         Type 1            Custom           yes yes yes    163  0
+EPKEDK+LMMathSymbols7-Regular        Type 1            Custom           yes yes yes    164  0

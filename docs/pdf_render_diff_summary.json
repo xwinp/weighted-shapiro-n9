@@ -1,0 +1,40 @@
+{
+  "baseline": "submitted n9_paper(1).pdf",
+  "revised": "paper/n9_paper.pdf",
+  "dpi": 140,
+  "engine": "pdftoppm",
+  "pages": 15,
+  "changed_pages": 3,
+  "changes": [
+    {
+      "page": 12,
+      "pct_changed": 0.050430535850703916,
+      "bbox": [
+        139,
+        774,
+        1052,
+        1378
+      ]
+    },
+    {
+      "page": 13,
+      "pct_changed": 0.015213358070500928,
+      "bbox": [
+        139,
+        478,
+        1050,
+        544
+      ]
+    },
+    {
+      "page": 14,
+      "pct_changed": 0.030718651096802357,
+      "bbox": [
+        139,
+        681,
+        1051,
+        1052
+      ]
+    }
+  ]
+}

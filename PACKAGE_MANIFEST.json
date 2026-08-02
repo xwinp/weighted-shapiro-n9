@@ -1,0 +1,20 @@
+{
+  "theorem": "H9=(0,a9] union [b9,1)",
+  "revision_date": "2026-08-02",
+  "full_command": "cd artifact && python run_n9_integration.py --profile full",
+  "expected_final_line": "DONE-N9-INTEGRATION profile=full scripts=30 failures=0",
+  "paper": "paper/n9_paper.pdf",
+  "validation_status": "artifact/VALIDATION_STATUS.md",
+  "source_patches": "SOURCE_PATCHES.md",
+  "audit": "docs/n9_full_audit_report.md",
+  "closure": "docs/n9_revision_closure_report.md",
+  "builder_method": "docs/n9_qdir_theta_builder_method.md",
+  "artifact_index": "artifact/CERTIFICATE_INDEX.json",
+  "reference_log": "artifact/logs/full_exhaustive.log",
+  "sha256": {
+    "paper": "67b6c8fd1c192568b3ed289daf94ac60e7230c79c4297c484736f1c54634cdb1",
+    "full_log": "1f0428c776cebf552e3a85b03ed7e86e39730adb03bfde3d087b64222b1978ae",
+    "source_builder": "ced264a4bf0572f6ba7e1580dc64d52c0ab83377c4d0b26c31b6f9df43305502",
+    "cached_tube": "e6016724c2c71ac6587185892db27712b2f0cafbb97ed31eb233df1fefbe8670"
+  }
+}

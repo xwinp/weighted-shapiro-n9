@@ -1,0 +1,6 @@
+PDF: /mnt/data/n9_revision_work/paper/n9_paper.pdf
+Pages: 15
+Encrypted: False
+Openable (PyMuPDF): True
+Likely scanned: False
+XFA present: False

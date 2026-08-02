@@ -1,0 +1,138 @@
+{
+  "schema_version": 2,
+  "theorem": "H9=(0,a9] union [b9,1), a9=a5, b9=b7",
+  "authoritative_obligations": {
+    "support-orbit exhaustion": [
+      "n9_support_orbits_exact.py"
+    ],
+    "terminal (3,3,3) face": [
+      "n9_multigap_333_exact.py"
+    ],
+    "terminal L=3 face and interval I3": [
+      "n9_l3_exact.py"
+    ],
+    "(2,3,4) face": [
+      "n9_multigap_234_exact.py"
+    ],
+    "(3,6) face": [
+      "n9_multigap_36_exact.py"
+    ],
+    "(4,5) face: unique branch, KKT lift, value >9": [
+      "n9_multigap_45_exact.py"
+    ],
+    "L=5 unique branch and Phi19 endpoints": [
+      "n9_l5_exact.py"
+    ],
+    "L=7 exact E^2 R decomposition and Psi45 reconstruction": [
+      "n9_l7_exact_structure.py"
+    ],
+    "L=7 R branch existence, uniqueness, positivity": [
+      "n9_l7_R_branch_exact.py"
+    ],
+    "L=7 R stationary-value sign portrait": [
+      "n9_l7_R_sign_exact.py"
+    ],
+    "L=7 E-component saddle on candidate window": [
+      "n9_l7_e_saddle.py"
+    ],
+    "L=7 E-component global positive-window exhaustion": [
+      "n9_l7_e_window_complete.py"
+    ],
+    "one-zero palindromic exclusion": [
+      "n9_l9_pal_exact.py"
+    ],
+    "non-palindromic G,S reconstruction": [
+      "round3/n9_nonpal_GS_reconstruction.py"
+    ],
+    "unique admissible pitchfork": [
+      "round3/n9_nonpal_bifurcation_exact.py"
+    ],
+    "direct source provenance for W23,W24,W34,Q_lambda,Theta": [
+      "round3/n9_qdir_theta_builder_exact.py"
+    ],
+    "negative local pitchfork coefficient": [
+      "round3/n9_lower_pitchfork_coeff_reg.py"
+    ],
+    "upper algebraic endpoint and negative limiting Hessian quantity": [
+      "round3/n9_tail_endpoint_cert.py",
+      "round3/n9_tail_laurent_D.py"
+    ],
+    "upper endpoint Jacobian regularity": [
+      "round3/n9_endpoint_regularity_iv.py"
+    ],
+    "no-reentry cover through A=0.6476": [
+      "round3/n9_a7_no_reentry_cert.py"
+    ],
+    "no-reentry seam A in [0.6476,0.6477]": [
+      "round3/n9_a7_no_reentry_seam_exact.py"
+    ],
+    "endpoint order and interval union": [
+      "n9_endpoint_order_exact.py",
+      "n9_integration_logic.py"
+    ],
+    "full-support Hessian and uniqueness": [
+      "n9_s0_uniform_exact.py"
+    ],
+    "core N exact record and unique sigma(A) branch": [
+      "round3/n9_nonpal_core_unique_sigma.py"
+    ]
+  },
+  "redundant_cross_checks": {
+    "cached QN/QD mean-envelope signs": [
+      "round3/n9_q_mean_envelope_full_cert.py"
+    ],
+    "cached common-Hessian-numerator collar concavity": [
+      "round3/n9_pitch_collar_concavity_cert.py"
+    ],
+    "deterministic regeneration of cached collar tube": [
+      "round3/n9_pitch_theta_tube_build.py"
+    ],
+    "cached L=7 structure consistency": [
+      "n9_l7_structure_fast.py",
+      "n9_l7_cached_data.py"
+    ]
+  },
+  "profiles": {
+    "quick": [
+      "n9_support_orbits_exact.py",
+      "n9_l3_exact.py",
+      "n9_l5_exact.py",
+      "n9_multigap_333_exact.py",
+      "n9_multigap_234_exact.py",
+      "n9_multigap_45_exact.py",
+      "n9_multigap_36_exact.py",
+      "n9_l7_structure_fast.py",
+      "n9_l7_R_branch_exact.py",
+      "n9_l7_R_sign_exact.py",
+      "n9_l7_e_saddle.py",
+      "n9_l7_e_window_complete.py",
+      "round3/n9_nonpal_GS_reconstruction.py",
+      "round3/n9_nonpal_bifurcation_exact.py",
+      "round3/n9_lower_pitchfork_coeff_reg.py",
+      "round3/n9_nonpal_core_unique_sigma.py",
+      "round3/n9_tail_endpoint_cert.py",
+      "round3/n9_endpoint_regularity_iv.py",
+      "n9_s0_uniform_exact.py",
+      "n9_integration_logic.py"
+    ],
+    "reconstruct": [
+      "n9_l7_exact_structure.py",
+      "n9_l9_pal_exact.py",
+      "n9_endpoint_order_exact.py",
+      "round3/n9_tail_laurent_D.py",
+      "round3/n9_pitch_theta_tube_build.py"
+    ],
+    "heavy": [
+      "round3/n9_qdir_theta_builder_exact.py",
+      "round3/n9_q_mean_envelope_full_cert.py",
+      "round3/n9_pitch_collar_concavity_cert.py",
+      "round3/n9_a7_no_reentry_cert.py",
+      "round3/n9_a7_no_reentry_seam_exact.py"
+    ]
+  },
+  "stored_logs": [
+    "logs/full_exhaustive.log",
+    "round3/n9_q_mean_envelope_full.log",
+    "round3/n9_a7_no_reentry_full.log"
+  ]
+}
